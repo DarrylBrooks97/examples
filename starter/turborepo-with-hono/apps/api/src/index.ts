@@ -1,9 +1,11 @@
-import { Hono } from "hono";
+import { Hono } from 'hono'
+import { CONSTANTS } from './lib/constants.js'
 
-const app = new Hono();
+const app = new Hono()
 
-app.get("/", (c) => {
-  return c.text("Hello from the Hono API!");
-});
+app.get('/', (c) => {
+  console.log(CONSTANTS)
+  return c.text('Hello from the Hono API!')
+})
 
-export default app;
+export default app
